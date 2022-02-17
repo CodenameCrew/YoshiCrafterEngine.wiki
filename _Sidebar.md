@@ -5,3 +5,4 @@
 
 # Character Editor
 * [Character Tab](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Tab)
+* [Create a character](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Create-a-Character)
