@@ -5,6 +5,7 @@
 
 # Scripting
 * [Song Configuration](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Song-Configuration)
+* [Character.hx](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character.hx)
 
 # Characters
 * [Character Tab](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Tab)
