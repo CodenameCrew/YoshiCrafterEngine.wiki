@@ -9,3 +9,4 @@
 * [Edit a character](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Edit-a-Character-(Character-Editor))
      * [Animation Selector](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Animations)
      * [Animation Settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Animation-Settings)
+     * [Note Colors]()
