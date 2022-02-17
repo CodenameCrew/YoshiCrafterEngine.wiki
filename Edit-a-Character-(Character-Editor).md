@@ -17,3 +17,5 @@ Once you open the Character Editor, you'll end up on this screen.
 11. Check [Character Settings]()
 12. Check [Health bar settings]()
 13. Camera target position
+
+You can use the arrow keys to move around the camera.
