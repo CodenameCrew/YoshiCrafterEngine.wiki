@@ -3,7 +3,7 @@
 * [Enabling Developer Mode](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Enabling-Developer-Mode)
 * [Creating your first mod](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Creating-your-first-mod)
 
-# Character Editor
+# Characters
 * [Character Tab](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Tab)
 * [Create a character](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Create-a-Character)
 * [Character Editor](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Edit-a-Character-(Character-Editor))
