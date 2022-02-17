@@ -2,7 +2,7 @@
 
 1. Preview health bar
 2. Your character's icon (1st frame)
-3. Edit Button: Click this button to open a [Color Picker](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Edit-a-Character-(Character-Editor))
+3. Edit Button: Click this button to open a [Color Picker](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Color-Picker)
 4. Click this button to automatically generate a color which mixes all of the icon's colors.
 5. Same as option 4, but is light sensitive, which gives a darker result majority of the time
 6. Use Most Present Color: Sorts all colors and set the health bar color to the color which is the most present in the icons.
