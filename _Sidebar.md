@@ -10,3 +10,6 @@
      * [Animation Selector](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Animations)
      * [Animation Settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Animation-Settings)
      * [Note Colors]()
+
+# Additional Resources
+* [Color Picker]()
