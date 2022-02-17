@@ -8,4 +8,4 @@
 6. Song Color Preview
 7. Select Color Button: Click this button to open a [Color Picker](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Color-Picker) to select a color for the background
 8. Apply & Save: Save all changes from the Song Settings window and apply them to the preview.
-9. "Add" button: Opens a new [Add a new song dialogue]().
+9. "Add" button: Opens a new [Add a new song dialogue](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Create-a-song).
