@@ -15,5 +15,6 @@
 
 # Songs
 * [Songs Tab](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Songs-Tab)
+     * [Create a song](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Create-a-song)
 # Additional Resources
 * [Color Picker](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Color-Picker)
