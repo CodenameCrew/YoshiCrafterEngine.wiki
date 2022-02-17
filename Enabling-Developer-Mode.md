@@ -1,5 +1,3 @@
-## Enabling Developer Mode
-
 To enable Developer Mode, it's quite simple:
 
 You can do it in two ways:
