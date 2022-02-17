@@ -1,5 +1,3 @@
-# Creating a mod
-
 ## Enabling Developer Mode
 
 To enable Developer Mode, it's quite simple:
