@@ -3,6 +3,9 @@
 * [Enabling Developer Mode](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Enabling-Developer-Mode)
 * [Creating your first mod](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Creating-your-first-mod)
 
+# Scripting
+* [Song Configuration](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Song-Configuration)
+
 # Characters
 * [Character Tab](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Tab)
 * [Create a character](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Create-a-Character)
