@@ -8,6 +8,7 @@
 * [Character.hx](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character.hx)
 * [Default Variables](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Default-Variables)
      * [`PlayState` and `PlayState_`](https://github.com/YoshiCrafter29/YoshiEngine/wiki/PlayState)
+     * [`EngineSettings`](https://github.com/YoshiCrafter29/YoshiEngine/wiki/EngineSettings)
 
 # Characters
 * [Character Tab](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Tab)
