@@ -5,7 +5,7 @@ This tab is about everything Character related of your mod. Here, you can create
 1. All characters from your mod
 2. Click this button to preview the Character on the right of the screen.
 3. Click this button to [create a Character](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Create-a-Character).
-4. Click this button to open the [Character Editor](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Editor) and edit the selected Character.
+4. Click this button to open the [Character Editor](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Edit-a-Character-(Character-Editor)) and edit the selected Character.
 5. Click this button to delete the current Character (cannot be undone).
 6. Character dance animation (120 BPM, synced to R.A.M. from the hex mod lmao)
 7. All other animations
