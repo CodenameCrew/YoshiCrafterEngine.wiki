@@ -12,10 +12,10 @@ Once you open the Character Editor, you'll end up on this screen.
 6. Check this to show Daddy Dearest and Boyfriend's shadows, useful for global offset.
 7. Click this button to save the Character.
 8. Click this button to exit the Character editor (WARNING: You **won't** be prompted on if you wanna save the Character's modifications or not)
-9. Check [Animation Settings]()
-10. Check [Note Colors]()
-11. Check [Character Settings]()
-12. Check [Health bar settings]()
+9. Check [Animation Settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Animation-Settings)
+10. Check [Note Colors](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Note-Colors)
+11. Check [Character Settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Settings)
+12. Check [Health bar settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Health-Bar-Settings)
 13. Camera target position
 
 You can use the arrow keys to move around the camera.
