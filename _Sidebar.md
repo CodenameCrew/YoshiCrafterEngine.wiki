@@ -11,6 +11,7 @@
      * [Animation Settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Animation-Settings)
      * [Note Colors](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Note-Colors)
      * [Character Settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Settings)
+     * [Health Color](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Health-Color)
 
 # Additional Resources
-* [Color Picker]()
+* [Color Picker](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Color-Picker)
