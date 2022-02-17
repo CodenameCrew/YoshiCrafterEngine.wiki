@@ -13,5 +13,7 @@
      * [Character Settings](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character-Settings)
      * [Health Color](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Health-Color)
 
+# Songs
+* [Songs Tab](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Songs-Tab)
 # Additional Resources
 * [Color Picker](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Color-Picker)
