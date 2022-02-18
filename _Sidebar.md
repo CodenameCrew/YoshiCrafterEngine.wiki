@@ -5,6 +5,7 @@
 * [Add Credits](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Credits)
 
 # Scripting
+* [Script Documentation](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Script-Documentation)
 * [Song Configuration](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Song-Configuration)
 * [Character.hx](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Character.hx)
 * [Default Variables](https://github.com/YoshiCrafter29/YoshiEngine/wiki/Default-Variables)
