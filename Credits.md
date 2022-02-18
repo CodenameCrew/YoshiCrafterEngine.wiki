@@ -28,3 +28,5 @@ Lets say, you finished your mod, except you need to credit the mod team, or your
 - `urls`: Array of URLs to the social media you want:
      - `name`: Name of the URL, for example, if you type in `Twitter`, the engine will show `< Twitter >` when you select your credit character.
      - `url`: Self-explanatory: The url that'll be opened when the user select the social media.
+
+Since `credits` is an array, you can put as much team members as you want (please don't add the entire school district, or else your pc may die lmao)
